@@ -15,7 +15,23 @@ Testing Libreelec
 
 Installing Libreelec only requires two simple actions: 1. burning the image to USB stick, 2. change uEnv.ini on the first partition (LIBREELEC) to pick the correct DTB file for your box. Stick to their howtos to create and boot the stick, see if everything works in Libreelec (sound, wifi, DVB tuner, etc). This will also resize the second partition (STORAGE) automatically, which we will use as the root partition instead. 
 
-If you have an Amlogic box it will probably not boot with the Libreelec boot scripts. The easiest way around this is to use Coreelec instead. If Coreelec works, copy the SYSTEM. SYSTEM.md5, KERNEL, KERNEL.md5 and dtb directory from the Libreelec image to your installation media. Rename the KERNEL file to kernel.img + the md5 file as well. Lastly copy the correct dtb file from the new dtb directory to "dtb.img". You then need to use "COREELEC" - not "LIBREELEC" - for all commands I listed.
+If you have an Amlogic box it will probably not boot with the Libreelec boot scripts. The easiest way around this is to use Coreelec instead. If Coreelec works, copy the SYSTEM. SYSTEM.md5, KERNEL, KERNEL.md5 and dtb directory from the Libreelec image to your installation media. Rename the KERNEL file to kernel.img + the md5 file as well. Lastly copy the correct dtb file from the new dtb directory to "dtb.img". 
+
+```
+tar xvf /mnt/2/LibreELEC-AMLGX.arm-10.0-nightly-20210331-44bd276.tar
+gzip -d CoreELEC-Amlogic-ng.arm-9.2.5-Generic.img.xz
+dd if=CoreELEC-Amlogic-ng.arm-9.2.5-Generic.img of=/dev/sdh bs=2M
+mount /dev/sdh2 /mnt/
+cp ./LibreELEC-AMLGX.arm-10.0-nightly-20210331-44bd276/target/* /mnt/
+cd /mnt/
+mv KERNEL kernel.img
+mv KERNEL.md5 kernel.img.md5
+cp device_trees/YOURDTBFILE dtb.img
+```
+
+If you do not need to perform this step, you have to use "LIBREELEC" instead of "COREELEC" for all further commands I listed.
+
+
 
 Installing the distribution
 ---------------------------
@@ -34,7 +50,7 @@ cp -ar /tmp/sdX2_from_ubuntu_image/* /media/STORAGE/
 In order to get the firmware and module files from Libreelec, do something like this:
 
 ```
-unsquashfs -d ~/squashfs-root /media/LIBREELEC/SYSTEM 
+unsquashfs -d ~/squashfs-root /media/COREELEC/SYSTEM 
 cd /media/STORAGE
 cp ~/squashfs-root/usr/lib/kernel-overlays/base/lib/modules/5.11.0-rc3/ usr/lib/modules/ -r
 rsync -lr ~/squashfs-root/usr/lib/kernel-overlays/base/lib/firmware/ usr/lib/firmware/
@@ -52,7 +68,7 @@ Finally you should also change /etc/fstab , so that it reflects the new uuids or
 
 ```
 LABEL=STORAGE     /               ext4    defaults,noatime,x-systemd.growfs   0   0
-LABEL=LIBREELEC   /boot/firmware  vfat    defaults                            0   1
+LABEL=COREELEC   /boot/firmware  vfat    defaults                            0   1
 ```
 
 On the first partition, create the file "post-sysroot.sh", with the following content:
