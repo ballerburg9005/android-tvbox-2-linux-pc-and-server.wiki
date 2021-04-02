@@ -86,4 +86,4 @@ echo "PermitRootLogin yes" >> /etc/ssh/sshd_config
 passwd
 apt remove flash-kernel 
 apt-mark hold flash-kernel
-systemctl enable serial-getty@ttyAML0
+systemctl enable serial-getty@ttyAML0 # use ttyS0 if not Amlogic
