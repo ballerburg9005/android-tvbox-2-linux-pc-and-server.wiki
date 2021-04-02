@@ -38,7 +38,7 @@ In order to get the firmware and module files from Libreelec, do something like 
 ```
 unsquashfs -d ~/squashfs-root /media/LIBREELEC/SYSTEM 
 cd /media/STORAGE
-cp ~/squashfs-root/usr/lib/kernel-overlays/base/lib/modules/5.11.0-rc3/ usr/lib/modules/ -r
+cp ~/squashfs-root/usr/lib/kernel-overlays/base/lib/modules/* usr/lib/modules/ -r
 rsync -lr ~/squashfs-root/usr/lib/kernel-overlays/base/lib/firmware/ usr/lib/firmware/
 ```
 
