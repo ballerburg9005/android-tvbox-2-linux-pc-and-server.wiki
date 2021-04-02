@@ -14,13 +14,15 @@ If your box is not Amlogic, follow the official LibreELEC instructions in place 
 
 1. Download the latest image LibreELEC-AMLGX .. box.img.gz from https://test.libreelec.tv/ and burn it onto your USB drive.
 2. Copy the files from the folder [bootscipts-amlogic](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/tree/main/bootscipts-amlogic) into the root folder of the first partition (LIBREELEC). See README-bootscripts.md for more info.
-3. Copy the correct dtb file for your box from the device_tree folder into the same location.
+3. Copy the correct dtb file for your box from the device_tree folder into the root folder.
+
+It should be just as simple as that.
 
 
 Installing the distribution
 ---------------------------
 
-After testing Libreelec, we simply wipe the second partition and put the root partition files from another image onto it (e.g. Ubuntu MATE aarch64 for Rasperry Pi). Any image of the same architectur should work without issues. But beware of Rasperry Pi specific packages, like flash-kernel, that might crash the first-run installer. 
+After testing Libreelec, we simply wipe the second partition and put the root partition files from another image onto it (e.g. Ubuntu MATE aarch64 for Rasperry Pi). Any image of the same architectur should work without issues. But beware of Rasperry Pi specific packages, like flash-kernel, that might crash the first-run installer.
 
 
 Copy the files from your distribution's image:
