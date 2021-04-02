@@ -3,34 +3,18 @@ Using Libreelec scaffolding and kernel
 
 In this tutorial, we will simply use an Libreelec image and switch out the root file system and its location, thanks to a hook in the initramfs of the Libreelec kernel that calls "post-sysroot.sh" on the first partition.
 
-Doing this doesn't just avoid tons of bugs, but it also saves you a lot of time and effort. 
-
 Beware that you need at least kernel 5.2 to use [video acceleration for Mali](https://www.phoronix.com/scan.php?page=news_item&px=Panfrost-DRM-For-Linux-5.2).
-
-I recommend using https://test.libreelec.tv/ which has the latest kernels.
-
 
 Testing Libreelec
 -----------------
 
-Installing Libreelec only requires two simple actions: 1. burning the image to USB stick, 2. change uEnv.ini on the first partition (LIBREELEC) to pick the correct DTB file for your box. Stick to their howtos to create and boot the stick, see if everything works in Libreelec (sound, wifi, DVB tuner, etc). This will also resize the second partition (STORAGE) automatically, which we will use as the root partition instead. 
+Once Libreelec runs, test if everything works properly (sound, wifi, DVB tuner, etc). 
 
-If you have an Amlogic box it will probably not boot with the Libreelec boot scripts. The easiest way around this is to use Coreelec instead. If Coreelec works, copy the SYSTEM. SYSTEM.md5, KERNEL, KERNEL.md5 and dtb directory from the Libreelec image to your installation media. Rename the KERNEL file to kernel.img + the md5 file as well. Lastly copy the correct dtb file from the new dtb directory to "dtb.img". 
+If your box is not Amlogic, follow the official LibreELEC instructions in place of this section.
 
-```
-tar xvf /mnt/2/LibreELEC-AMLGX.arm-10.0-nightly-20210331-44bd276.tar
-gzip -d CoreELEC-Amlogic-ng.arm-9.2.5-Generic.img.xz
-dd if=CoreELEC-Amlogic-ng.arm-9.2.5-Generic.img of=/dev/sdh bs=2M
-mount /dev/sdh2 /mnt/
-cp ./LibreELEC-AMLGX.arm-10.0-nightly-20210331-44bd276/target/* /mnt/
-cd /mnt/
-mv KERNEL kernel.img
-mv KERNEL.md5 kernel.img.md5
-cp device_trees/YOURDTBFILE dtb.img
-```
-
-If you do not need to perform this step, you have to use "LIBREELEC" instead of "COREELEC" for all further commands I listed.
-
+1. Download the latest image LibreELEC-AMLGX .. box.img.gz from https://test.libreelec.tv/ and burn it onto your USB drive.
+2. Copy the files from the folder [bootscipts-amlogic](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/tree/main/bootscipts-amlogic) into the root folder of the first partition (LIBREELEC). See README-bootscripts.md for more info.
+3. Copy the correct dtb file for your box from the device_tree folder into the same location.
 
 
 Installing the distribution
@@ -50,7 +34,7 @@ cp -ar /tmp/sdX2_from_ubuntu_image/* /media/STORAGE/
 In order to get the firmware and module files from Libreelec, do something like this:
 
 ```
-unsquashfs -d ~/squashfs-root /media/COREELEC/SYSTEM 
+unsquashfs -d ~/squashfs-root /media/LIBREELEC/SYSTEM 
 cd /media/STORAGE
 cp ~/squashfs-root/usr/lib/kernel-overlays/base/lib/modules/5.11.0-rc3/ usr/lib/modules/ -r
 rsync -lr ~/squashfs-root/usr/lib/kernel-overlays/base/lib/firmware/ usr/lib/firmware/
@@ -68,7 +52,7 @@ Finally you should also change /etc/fstab , so that it reflects the new uuids or
 
 ```
 LABEL=STORAGE     /               ext4    defaults,noatime,x-systemd.growfs   0   0
-LABEL=COREELEC   /boot/firmware  vfat    defaults                            0   1
+LABEL=LIBREELEC   /boot/firmware  vfat    defaults                            0   1
 ```
 
 On the first partition, create the file "post-sysroot.sh", with the following content:
