@@ -14,9 +14,9 @@ If your box is not Amlogic, follow the official LibreELEC instructions in place 
 
 1. Download the latest image LibreELEC-AMLGX .. box.img.gz from https://test.libreelec.tv/ and burn it onto your USB drive.
 2. Copy the files from the folder [bootscipts-amlogic](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/tree/main/bootscipts-amlogic) into the root folder of the first partition (LIBREELEC). See README-bootscripts.md for more info.
-3. Download the correct dtb file from into the root folder and name it "dtb.img" .
+3. Put the correct dtb file from into the root folder and name it "dtb.img" .
 
-It is better to take the dtb file from Coreelec if your Box is Amlogic. Look up your box in the [list](https://coreelec.org/dtb/), then download the [Coreelec-ng...tar file](https://relkai.coreelec.org/)) and take it from there.
+It is better to take the dtb file from [the latest Coreelec-ng...tar file](https://relkai.coreelec.org/)). Look up your box in [this list](https://coreelec.org/dtb/).
 
 It should be just as simple as that.
 
