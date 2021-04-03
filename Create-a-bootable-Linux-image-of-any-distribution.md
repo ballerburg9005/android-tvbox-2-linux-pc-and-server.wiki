@@ -8,8 +8,6 @@ Beware that you need at least kernel 5.2 to use [video acceleration for Mali](ht
 Testing Libreelec
 -----------------
 
-Once Libreelec runs, test if everything works properly (sound, wifi, DVB tuner, etc). 
-
 If your box is not Amlogic, follow the official LibreELEC instructions in place of this section.
 
 1. Download the latest image LibreELEC-AMLGX .. box.img.gz from https://test.libreelec.tv/ and burn it onto your USB drive.
@@ -19,6 +17,8 @@ If your box is not Amlogic, follow the official LibreELEC instructions in place 
 It is better to take the dtb file from [the latest Coreelec-ng...tar file](https://relkai.coreelec.org/)). Look up your box in [this list](https://coreelec.org/dtb/).
 
 Lastly, use the "toothpick method" to boot your box into Libreelec. To put simply, this means holding down some hidden switch for 15 seconds, which is usually behind the AV jack, while plugging the power jack into the box. Try to use "the first" usb port, sometimes not all are bootable. This switch could also be the power button itself.
+
+Test if everything works properly (sound, wifi, DVB tuner, etc). 
 
 Installing the distribution
 ---------------------------
