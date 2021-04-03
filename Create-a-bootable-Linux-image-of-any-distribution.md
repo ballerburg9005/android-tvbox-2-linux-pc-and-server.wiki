@@ -23,7 +23,7 @@ Test if everything works properly (sound, wifi, DVB tuner, etc).
 Installing the distribution
 ---------------------------
 
-After testing Libreelec, we simply wipe the second partition and put the root partition files from another image onto it (e.g. Ubuntu MATE aarch64 for Rasperry Pi). Any image of the same architectur should work without issues. But beware of Rasperry Pi specific packages, like flash-kernel, that might crash the first-run installer.
+After testing Libreelec, we simply wipe the second partition and put the root partition files from another image onto it (e.g. Ubuntu MATE aarch64 for Rasperry Pi). Any image of the same architecture should work without issues. But beware of Rasperry Pi specific packages, like flash-kernel, that might crash the first-run installer.
 
 
 Copy the files from your distribution's image:
