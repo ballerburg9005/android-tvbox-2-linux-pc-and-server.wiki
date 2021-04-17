@@ -9,6 +9,8 @@ MAKEFLAGS="-j8" ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX ./scripts/build linux
 MAKEFLAGS="-j8" ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX ./scripts/build linux-firmware
 ```
 
+The config is here: ./projects/Amlogic/linux/linux.aarch64.conf
+
 Copy the files
 --------------
 
@@ -49,6 +51,7 @@ The Libreelec build system doesn't work for source code changes. Edit scripts/bu
      exit 0
    fi
 ```
+
 
 
 
