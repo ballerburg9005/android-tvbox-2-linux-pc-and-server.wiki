@@ -3,7 +3,7 @@ Usually you would get the right DTB file from Libreelec. Or maybe someone has po
 This is how you would get the DTB file from the main flash where Uboot and Android are installed.
 
 Copy from eMMC
-==============
+--------------
 ```
 $ binwalk /dev/mmcblk0 
 
@@ -42,7 +42,7 @@ $ gzip -d dtb.img
 Now process the file as described in the first step.
 
 Copy from Android
-=================
+-----------------
 This might be easier, but your system needs to be rooted for it. It seems most boxes from China are rooted by default.
 
 ```
@@ -53,6 +53,6 @@ $ dd if=/dev/dtb of=/storage/1234-1234/dtb.raw.gz #put to usb stick
 What I got from this was the entire dtb partition, gzip compressed, as described in the second step of "Copy from eMMC".
 
 Pitfalls
-========
+--------
 
 It still might not work. I can't tell you why.
