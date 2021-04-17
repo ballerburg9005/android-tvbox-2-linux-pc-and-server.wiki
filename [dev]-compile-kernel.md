@@ -21,6 +21,7 @@ cp build.LibreELEC-*/install_pkg/linux-*/.image/uImage.lzo /media/LIBREELEC/KERN
 cp build.LibreELEC-*/install_pkg/linux-*/usr/lib/kernel-overlays/base/lib/modules/* /media/STORAGE/usr/lib/modules/ -r
 rsync -lr build.LibreELEC-*/install_pkg/kernel-firmware-*/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
 rsync -lr build.LibreELEC-*/install_pkg/dvb-firmware-*/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
+rsync -lr build.LibreELEC-*/build/linux-*/dest/include/ /media/STORAGE/usr/include/
 ```
 
 <details>
