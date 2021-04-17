@@ -1,4 +1,4 @@
-Compiling the Kernel from Libreelec
+Compiling the kernel from Libreelec
 ===================================
 
 Stick to the manual on the Libreelec website. 
@@ -12,7 +12,7 @@ MAKEFLAGS="-j8" ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX ./scripts/build linux
 MAKEFLAGS="-j8" ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX ./scripts/build linux-firmware
 ```
 
-Copy the Files
+Copy the files
 ===============
 
 /media/LIBREELEC is the first and /media/STORAGE the second partition of your ARM installation.
@@ -27,7 +27,7 @@ rsync -lr build.LibreELEC-AMLGX.aarch64-9.80-devel/install_pkg/dvb-firmware-1.4.
 If you want to put a new kernel into the SYSTEM file of Libreelec instead of your Linux distribution, you have to use squashfstools to unpack and repack the kernel.
 
 
-Force to Always Recompile
+Force to always recompile
 =========================
 The Libreelec build system doesn't work for source code changes. Edit scripts/build to excempt the linux package on line 47:
 
