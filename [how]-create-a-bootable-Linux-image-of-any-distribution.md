@@ -59,7 +59,7 @@ rsync -lr ~/squashfs-root/usr/lib/kernel-overlays/base/lib/firmware/ usr/lib/fir
 This is just so that the initramfs from Libreelec feels less confused:
 
 ```
-for i in ~/squashfs-root/usr/lib/kernel-overlays/base/lib/modules/*; do mkdir -p usr/lib/kernel-overlays/base/lib/modules/$i; done
+for i in `/bin/ls -w 1 ~/squashfs-root/usr/lib/kernel-overlays/base/lib/modules/`; do mkdir -p usr/lib/kernel-overlays/base/lib/modules/$i; done
 mkdir flash
 mkdir storage
 ```
