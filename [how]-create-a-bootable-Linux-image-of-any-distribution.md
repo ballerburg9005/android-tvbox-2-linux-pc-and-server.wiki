@@ -44,7 +44,7 @@ rsync -lr ~/squashfs-root/usr/lib/kernel-overlays/base/lib/firmware/ usr/lib/fir
 ```
 
 <details>
-  <summary>You might also want to include the firmware from Coreelec</summary>
+  <summary>For Amlogic, you might also want to include the firmware from Coreelec</summary>
 
 
   https://relkai.coreelec.org/
