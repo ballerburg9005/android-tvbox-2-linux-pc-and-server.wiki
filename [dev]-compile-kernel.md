@@ -1,9 +1,6 @@
-Compiling the kernel from Libreelec
-===================================
+Hint: This tutorial is only useful if you are developing or debugging on the kernel itself.
 
-Stick to the manual on the Libreelec website. 
-
-This tutorial is only useful if you are developing or debugging on the kernel itself.
+Here we use Libreelec to compile the kernel. Stick to the manual on their website. 
 
 ```
 git clone https://github.com/chewitt/LibreELEC.tv/
