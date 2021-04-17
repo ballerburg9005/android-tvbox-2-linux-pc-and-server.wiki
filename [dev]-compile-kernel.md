@@ -10,7 +10,7 @@ MAKEFLAGS="-j8" ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX ./scripts/build linux-
 ```
 
 Copy the files
-===============
+--------------
 
 /media/LIBREELEC is the first and /media/STORAGE the second partition of your ARM installation.
 
@@ -25,7 +25,8 @@ If you want to put a new kernel into the SYSTEM file of Libreelec instead of you
 
 
 Force to always recompile
-=========================
+-------------------------
+
 The Libreelec build system doesn't work for source code changes. Edit scripts/build to excempt the linux package on line 47:
 
 ``` 
