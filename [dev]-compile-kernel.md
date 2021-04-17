@@ -1,4 +1,4 @@
-Hint: This tutorial is only useful if you are developing or debugging on the kernel itself.
+_Hint: This tutorial is only useful if you are developing or debugging on the kernel itself._
 
 Here we use Libreelec to compile the kernel. Stick to the manual on their website. 
 
