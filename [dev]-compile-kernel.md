@@ -15,10 +15,10 @@ Copy the files
 /media/LIBREELEC is the first and /media/STORAGE the second partition of your ARM installation.
 
 ```
-cp ./LibreELEC.tv/build.LibreELEC-AMLGX.aarch64-9.80-devel/install_pkg/linux-.../.image/uImage.lzo /media/LIBREELEC/KERNEL
-cp build.LibreELEC-AMLGX.aarch64-9.80-devel/install_pkg/linux-.../usr/lib/kernel-overlays/base/lib/modules/5.11.0-rc3 /media/STORAGE/usr/lib/modules/ -r
-rsync -lr build.LibreELEC-AMLGX.aarch64-9.80-devel/install_pkg/kernel-firmware-20201218/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
-rsync -lr build.LibreELEC-AMLGX.aarch64-9.80-devel/install_pkg/dvb-firmware-1.4.0/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
+cp build.LibreELEC-*/install_pkg/linux-*/.image/uImage.lzo /media/LIBREELEC/KERNEL
+cp build.LibreELEC-*/install_pkg/linux-*/usr/lib/kernel-overlays/base/lib/modules/* /media/STORAGE/usr/lib/modules/ -r
+rsync -lr build.LibreELEC-*/install_pkg/kernel-firmware-*/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
+rsync -lr build.LibreELEC-*/install_pkg/dvb-firmware-*/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
 ```
 
 If you want to put a new kernel into the SYSTEM file of Libreelec instead of your Linux distribution, you have to use squashfstools to unpack and repack the kernel.
