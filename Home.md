@@ -1,4 +1,4 @@
-The goal of this project is to fully document and describe the process of creating a working Linux image for a particular and $30 cheap Amlogic Android TV Box. The box I am currently working with is the X86 Max Plus. This image will turn the box into all of the following:
+The goal of this project is to create a working Linux image for a particular and $30 cheap Amlogic Android TV Box and to fully document and describe the process of it as well as to somehow facilitate that everyone can install and use this image no matter their technical expertise. The box I am currently working with is the X86 Max Plus. This image will turn the box into all of the following:
 
 1. A mediacenter / TVbox with real Linux Desktop Environment
 2. A small PC to run Libreoffice, read PDFs, browse the web, email and so forth
