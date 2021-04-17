@@ -16,13 +16,13 @@ installing the image
 
 how to make the image from scratch
 ----------------------------------
-* ✅ [Create a bootable Linux image of any distribution](Create-a-bootable-Linux-image-of-any-distribution)
+* ✅ [create a bootable Linux image of any distribution](Create-a-bootable-Linux-image-of-any-distribution)
 * ❌ configuring distribution: speedups, etc.
 * ❌ autoscripts for Yunohost
 
 for developers
 --------------
-* ✅ [Compile-Kernel](%5Bdev%5D-Compile-Kernel)
+* ✅ [compile a kernel yourself](%5Bdev%5D-Compile-Kernel)
 
 X96 Max Plus
 ------------
