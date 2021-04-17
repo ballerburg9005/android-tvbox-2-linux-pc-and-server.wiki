@@ -21,6 +21,19 @@ rsync -lr build.LibreELEC-*/install_pkg/kernel-firmware-*/usr/lib/kernel-overlay
 rsync -lr build.LibreELEC-*/install_pkg/dvb-firmware-*/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
 ```
 
+<details>
+  <summary>For Amlogic, you might also want to include the firmware from Coreelec</summary>
+
+
+  https://relkai.coreelec.org/
+  ```
+  tar xvf CoreELEC-Amlogic-ng.arm-*.tar
+  unsquashfs -d COREELEC-NG-SYSTEM  CoreELEC-Amlogic-ng.*/target/SYSTEM
+  rsync -lr COREELEC-NG-SYSTEM/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
+  ```
+</details>
+
+
 If you want to put a new kernel into the SYSTEM file of Libreelec instead of your Linux distribution, you have to use squashfstools to unpack and repack the kernel.
 
 
