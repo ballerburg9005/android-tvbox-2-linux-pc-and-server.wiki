@@ -16,7 +16,7 @@ installing the image
 
 how to make the image from scratch
 ----------------------------------
-* ✅ [create a bootable Linux image of any distribution]((%5Bhow%5D-create-a-bootable-Linux-image-of-any-distribution)
+* ✅ [create a bootable Linux image of any distribution](%5Bhow%5D-create-a-bootable-Linux-image-of-any-distribution)
 * ❌ configuring distribution: speedups, etc.
 * ❌ autoscripts for Yunohost
 
