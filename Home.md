@@ -1,8 +1,8 @@
 The goal of this project is to create a working Linux image for a particular and $30 cheap Amlogic Android TV Box and to fully document and describe the process of it as well as to somehow facilitate that everyone can install and use this image no matter their technical expertise. The box I am currently working with is the X86 Max Plus. This image will turn the box into all of the following:
 
-1. A mediacenter / TVbox with real Linux Desktop Environment
-2. A small PC to run Libreoffice, read PDFs, browse the web, email and so forth
-3. A server to host your website, email, data, fediverse and other services via Yunohost
+1. A **mediacenter** / TVbox with real Linux Desktop Environment
+2. A **small PC** to run Libreoffice, read PDFs, browse the web, email and so forth
+3. A **server** to host your website, email, data, fediverse and other services via Yunohost
 
 Yunohost is a sort of fully fledged GUI appstore for server applications. It makes it very easy for endusers to set up and manage what they need. Pair this with your modern 100Mbit or 1000Mbit line at home and it is even better than in a datacenter.
 
