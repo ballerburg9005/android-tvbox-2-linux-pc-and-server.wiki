@@ -22,7 +22,7 @@ how to make the image from scratch
 
 for developers
 ==============
-* ❌ [Compile-Kernel](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/wiki/Compile-Kernel-(only-for-dev))
+* ✅ [Compile-Kernel](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/wiki/Compile-Kernel-(only-for-dev))
 
 X96 Max Plus
 ------------
