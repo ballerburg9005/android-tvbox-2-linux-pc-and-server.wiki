@@ -16,7 +16,7 @@ installing the image
 
 how to make the image from scratch
 ----------------------------------
-* ✅ [Create-a-bootable-Linux-image-of-any-distribution](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/wiki/Create-a-bootable-Linux-image-of-any-distribution)
+* ✅ [Create a bootable Linux image of any distribution](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/wiki/Create-a-bootable-Linux-image-of-any-distribution)
 * ❌ configuring distribution: speedups, etc.
 * ❌ autoscripts for Yunohost
 
