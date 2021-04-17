@@ -43,6 +43,18 @@ cp ~/squashfs-root/usr/lib/kernel-overlays/base/lib/modules/* usr/lib/modules/ -
 rsync -lr ~/squashfs-root/usr/lib/kernel-overlays/base/lib/firmware/ usr/lib/firmware/
 ```
 
+<details>
+  <summary>You might also want to include the firmware from Coreelec</summary>
+
+
+  https://relkai.coreelec.org/
+  ```
+  tar xvf CoreELEC-Amlogic-ng.arm-*.tar
+  unsquashfs -d COREELEC-NG-SYSTEM  CoreELEC-Amlogic-ng.*/target/SYSTEM
+  rsync -lr COREELEC-NG-SYSTEM/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
+  ```
+</details>
+
 
 This is just so that the initramfs from Libreelec feels less confused:
 
