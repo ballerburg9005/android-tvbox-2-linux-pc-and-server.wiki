@@ -24,7 +24,7 @@ rsync -lr build.LibreELEC-AMLGX.aarch64-9.80-devel/install_pkg/kernel-firmware-2
 rsync -lr build.LibreELEC-AMLGX.aarch64-9.80-devel/install_pkg/dvb-firmware-1.4.0/usr/lib/kernel-overlays/base/lib/firmware/ /media/STORAGE/lib/firmware/
 ```
 
-If you want to put a new Kernel into Libreelec, you would have to repack the SYSTEM file from the first partition with squashfstools and the new module and firmware files.
+If you want to put a new kernel into the SYSTEM file of Libreelec instead of your Linux distribution, you have to use squashfstools to unpack and repack the kernel.
 
 
 Force to Always Recompile
