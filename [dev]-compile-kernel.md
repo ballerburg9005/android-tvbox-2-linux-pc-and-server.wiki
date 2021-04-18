@@ -64,7 +64,11 @@ CONFIG_MESSAGE_LOGLEVEL_DEFAULT=7
 Edit ./packages/sysutils/busybox/scripts/init:
 * remove the line "echo '1 4 1 7' > /proc/sys/kernel/printk"
 
-TODO: Find out more details about Libreelec's method to make the kernel image:
+
+TODO
+----
+
+* Find out more details about Libreelec's method to make the kernel image:
 
 - initramfs might contain SOC specific initialization steps? -> haven't found anything
 - has optimized and working kernel config?
