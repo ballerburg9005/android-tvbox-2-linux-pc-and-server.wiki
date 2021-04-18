@@ -9,8 +9,6 @@ MAKEFLAGS="-j8" ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX ./scripts/build linux
 MAKEFLAGS="-j8" ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX ./scripts/build linux-firmware
 ```
 
-The config is here: ./projects/Amlogic/linux/linux.aarch64.conf
-
 Copy the files
 --------------
 
@@ -53,8 +51,19 @@ The Libreelec build system doesn't work for source code changes. Edit scripts/bu
    fi
 ```
 
+Tweak kernel
+-----------
+The config is here: ./projects/Amlogic/linux/linux.aarch64.conf
 
+```
+CONFIG_CONSOLE_LOGLEVEL_DEFAULT=7
+CONFIG_CONSOLE_LOGLEVEL_QUIET=7
+CONFIG_MESSAGE_LOGLEVEL_DEFAULT=7
+```
 
+Edit ./packages/sysutils/busybox/scripts/init:
+* remove the line with force_fsck
+* remove the line "echo '1 4 1 7' > /proc/sys/kernel/printk"
 
 TODO: Find out more details about Libreelec's method to make the kernel image:
 
