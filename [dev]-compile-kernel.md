@@ -5,8 +5,8 @@ Here we use Libreelec to compile the kernel. Stick to the manual on their websit
 ```
 git clone https://github.com/chewitt/LibreELEC.tv/
 cd LibreELEC.tv
-MAKEFLAGS="-j8" ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX ./scripts/build linux
-MAKEFLAGS="-j8" ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX ./scripts/build linux-firmware
+env -i sh -c 'CONCURRENCY_MAKE_LEVEL=12 ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX bash -x ./scripts/build linux 2>&1| tee log-linux.txt'
+env -i sh -c 'CONCURRENCY_MAKE_LEVEL=12 ARCH=aarch64 PROJECT=Amlogic DEVICE=AMLGX bash -x ./scripts/build linux-firmware 2>&1| tee log-linux-firmware.txt'
 ```
 
 Copy the files
