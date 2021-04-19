@@ -30,4 +30,4 @@ X96 Max Plus
 * ✅ Bug: colors distorted, looks like a green/pink negative image
 * ❌ No sound
 * ❌ Screen tearing
-* ❌ Wifi not working in Linux 5 (firmware?), but it works in Coreelec (Linux 4)
+* ❌ Wifi not working
