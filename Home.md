@@ -27,5 +27,5 @@ for developers
 X96 Max Plus
 ------------
 * ✅ Video acceleration in browser
-* ❌ Bug: colors distorted, looks like a green/pink negative image
+* ✅ Bug: colors distorted, looks like a green/pink negative image
 * ❌ Wifi not working in Linux 5 (firmware?), but it works in Coreelec (Linux 4)
