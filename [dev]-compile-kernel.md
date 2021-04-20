@@ -64,7 +64,7 @@ CONFIG_MESSAGE_LOGLEVEL_DEFAULT=7
 Edit ./packages/sysutils/busybox/scripts/init:
 * remove the line "echo '1 4 1 7' > /proc/sys/kernel/printk"
 
-Edit cfgload, add "earlyprintk=dbgp,keep" (see how to recompile the file in folder bootscipts-amlogic)
+Edit cfgload, add "earlyprintk=dbgp,keep nofsck" (see how to recompile the file in folder bootscipts-amlogic)
 
 TODO
 ----
