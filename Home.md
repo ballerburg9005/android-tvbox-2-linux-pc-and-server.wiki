@@ -4,7 +4,7 @@ The goal of this project is to create a working Linux image for a particular and
 2. A **small PC** good enough to run Libreoffice, browse the web, read PDFs or email and so forth
 3. A **server** to host your website, email, data, fediverse and other services via Yunohost
 
-Yunohost is a sort of fully fledged web-GUI appstore for server applications. It makes it very easy for endusers to set up and manage what they need. Pair this with your modern 100Mbit or 1000Mbit line at home and such a $30 box can easily outperform a mid-range server.
+Yunohost is a sort of fully fledged web-GUI appstore for server applications. It makes it very easy for endusers to set up and manage what they need. Pair this with your modern 100Mbit or 1000Mbit line at home and such a $30 box might provide even higher bandwidth than mid-range servers, and similar compute power to a cheap vserver.
 
 
 installing the image
