@@ -16,7 +16,7 @@ If your box is not Amlogic, follow the official LibreELEC instructions in place 
 
 It is better to take the dtb file from [the latest Coreelec-ng...tar file](https://relkai.coreelec.org/)). Look up your box in [this list](https://coreelec.org/dtb/).
 
-Lastly, use the "toothpick method" to boot your box into Libreelec. To put simply, this means holding down some hidden switch for 15 seconds, which is usually behind the AV jack, while plugging the power jack into the box. Try to use "the first" usb port, sometimes not all are bootable. This switch could also be the power button itself.
+Lastly, use the "toothpick method" to boot your box into Libreelec. To put simply, this means holding down some hidden switch for 15 seconds, which is usually behind the AV jack, while plugging the power jack into the box. Try to use "the first" usb port, sometimes not all are bootable. This switch could also be the power button itself. After the first successful boot, you no longer need to do this.
 
 Test if everything works properly (sound, wifi, DVB tuner, etc). 
 
