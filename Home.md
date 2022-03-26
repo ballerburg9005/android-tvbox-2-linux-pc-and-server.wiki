@@ -31,3 +31,4 @@ X96 Max Plus
 * ❌ No sound
 * ❌ Screen tearing
 * ❌ Wifi not working
+* ❌ The USB 3.0 ports started failing after I used them with an old SSD for a few weeks. This is when I gave up.
