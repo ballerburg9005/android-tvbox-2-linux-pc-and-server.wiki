@@ -22,7 +22,7 @@ how to make the image from scratch
 
 miscellaneous
 ----------------------------------
-* ✅ [for people new to SoCs](%5Bmsc%5D-introduction for people new to SoCs)
+* ✅ [for people new to SoCs](%5Bmsc%5D-introduction-for-people-new-to-SoCs)
 
 for developers
 --------------
