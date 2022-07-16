@@ -20,6 +20,10 @@ how to make the image from scratch
 * ❌ configuring distribution: speedups, etc.
 * ❌ autoscripts for Yunohost
 
+miscellaneous
+----------------------------------
+* ✅ [for people new to SoCs](%5Bmsc%5D-introduction for people new to SoCs)
+
 for developers
 --------------
 * ✅ [compile a kernel yourself](%5Bdev%5D-Compile-Kernel)
