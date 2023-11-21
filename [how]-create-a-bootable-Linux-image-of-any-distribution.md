@@ -14,11 +14,18 @@ If your box is not Amlogic, follow the official LibreELEC instructions in place 
 2. Copy the files from the folder [bootscipts-amlogic](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/tree/main/bootscipts-amlogic) into the root folder of the first partition (LIBREELEC). See README-bootscripts.md for more info.
 3. Put the correct dtb file from into the root folder and name it "dtb.img" .
 
-It is better to take the dtb file from [the latest Coreelec-ng...tar file](https://relkai.coreelec.org/)). Look up your box in [this list](https://coreelec.org/dtb/).
+It is better to take the dtb file from [the latest Coreelec-ng...tar file](https://relkai.coreelec.org/)). Look up your box in [this list](https://coreelec.org/dtb/). However be aware that DTB files for 3.1 kernels are incompatible with 5+ kernel DTB files.
 
 Lastly, use the "toothpick method" to boot your box into Libreelec. To put simply, this means holding down some hidden switch for 15 seconds, which is usually behind the AV jack, while plugging the power jack into the box. Try to use "the first" usb port, sometimes not all are bootable. This switch could also be the power button itself. After the first successful boot, you no longer need to do this.
 
 Test if everything works properly (sound, wifi, DVB tuner, etc). 
+
+Sources of error:
+
+* not pressing the right button or using wrong USB port
+* DTB file doesn't match the box or DTB file is outdated
+* u-boot is outdated (e.g. often with 905d or stuff from before 2019), see the note "running newer u-boot versions"
+
 
 Installing the distribution
 ---------------------------
