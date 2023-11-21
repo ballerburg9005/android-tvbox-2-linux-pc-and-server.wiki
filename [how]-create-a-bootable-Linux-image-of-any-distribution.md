@@ -3,7 +3,13 @@ Using Libreelec scaffolding and kernel
 
 In this tutorial, we will simply use an Libreelec image and switch out the root file system and its location, thanks to a hook in the initramfs of the Libreelec kernel that calls "post-sysroot.sh" on the first partition.
 
-Beware that you need at least kernel 5.2 to use [video acceleration for Mali](https://www.phoronix.com/scan.php?page=news_item&px=Panfrost-DRM-For-Linux-5.2).
+Beware that you need at least kernel 5.2 to use [video acceleration for Mali](https://www.phoronix.com/scan.php?page=news_item&px=Panfrost-DRM-For-Linux-5.2). 
+
+LibreELEC 9 was the last version to use the 3.1 kernel, this produces two issues: 
+
+1. The dtb files from v5 kernels are incompatible with v3 dtb files, so you have to rely on LibreELEC to supply the correct DTB
+2. If your box is of the v3 era (<2019?), it might run a very old u-boot version that can't boot newer v5+ kernels (see the note "running newer u-boot versions")
+
 
 Testing Libreelec
 -----------------
@@ -16,8 +22,6 @@ If your box is not Amlogic, follow the official LibreELEC instructions in place 
 
 It is better to take the dtb file from [the latest Coreelec-ng...tar file](https://relkai.coreelec.org/)). Look up your box in [this list](https://coreelec.org/dtb/). 
 
-_Be aware that DTB files for 3.1 kernels are incompatible with 5+ kernel DTB files. LibreELEC 9.0 was the last version to run on v3 kernels, and it might be quite challenging on boxes from that era to run the newer kernels. You can still run a recent distribution with a v3 kernel by following this tutorial though, if you pick a LibreELEC 9 image as basis. It is however not recommended._
-
 Lastly, use the "toothpick method" to boot your box into Libreelec. To put simply, this means holding down some hidden switch for 15 seconds, which is usually behind the AV jack, while plugging the power jack into the box. Try to use "the first" usb port, sometimes not all are bootable. This switch could also be the power button itself. After the first successful boot, you no longer need to do this.
 
 Test if everything works properly (sound, wifi, DVB tuner, etc). 
@@ -26,7 +30,7 @@ Sources of error:
 
 * not pressing the right button or using wrong USB port
 * DTB file doesn't match the box or DTB file is outdated (try other files matching the SoC's type, try LibreELEC 9)
-* u-boot is outdated (e.g. often with 905d or stuff from before 2019), see the note "running newer u-boot versions"
+* u-boot is outdated
 
 
 Installing the distribution
