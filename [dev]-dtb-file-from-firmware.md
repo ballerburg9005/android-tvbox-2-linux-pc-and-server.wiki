@@ -1,6 +1,8 @@
 Usually you would get the right DTB file from Libreelec. Or maybe someone has posted a better version of it online.
 
-This is how you would get the DTB file from the main flash where Uboot and Android are installed.
+_Be aware that the DTB file format from v5+ kernels is incompatible with v3 kernels._
+
+This howto tells you how you will get the DTB file from the main flash where Uboot and Android are installed.
 
 Copy from eMMC
 --------------
