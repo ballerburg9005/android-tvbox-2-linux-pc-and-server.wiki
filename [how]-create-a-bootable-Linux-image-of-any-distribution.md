@@ -25,7 +25,7 @@ Test if everything works properly (sound, wifi, DVB tuner, etc).
 Sources of error:
 
 * not pressing the right button or using wrong USB port
-* DTB file doesn't match the box or DTB file is outdated
+* DTB file doesn't match the box or DTB file is outdated (try other files matching the SoC's type, try LibreELEC 9)
 * u-boot is outdated (e.g. often with 905d or stuff from before 2019), see the note "running newer u-boot versions"
 
 
