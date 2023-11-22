@@ -1,4 +1,4 @@
-Alternatives to this totorial
+Alternatives to this tutorial
 =============================
 It is worth checking out the [Amlogic repository for Armbian](https://github.com/ophub/amlogic-s9xxx-armbian). This will offer you advantages over this method, because you will not run into issues with outdated u-boot files, and they offer dozen of images which are idividually compiled for the specific SoC. However if there are issues or you need a more universal approach, it might be worth following this tutorial.
 
