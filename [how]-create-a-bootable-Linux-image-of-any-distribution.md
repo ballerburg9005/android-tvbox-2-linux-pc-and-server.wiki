@@ -12,7 +12,7 @@ Beware that you need at least kernel 5.2 to use [video acceleration for Mali](ht
 LibreELEC 9 was the last version to use the 3.1 kernel, this produces two issues: 
 
 1. The dtb files from v5 kernels are incompatible with v3 dtb files, so for v5+ you have to rely on LibreELEC to supply the correct DTB
-2. If your box is of the v3 era (<2019?), it might run a very old u-boot version that can't boot newer v5+ kernels (see the note "[running newer u-boot versions](/%5Bhow%5D-running-newer-u‐boot)")
+2. If your box is of the v3 era (<2019?), it might run a very old u-boot version that can't boot newer v5+ kernels (see the note "[running newer u-boot versions](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/wiki/%5Bhow%5D-running-newer-u%E2%80%90boot)")
 
 
 Testing Libreelec
