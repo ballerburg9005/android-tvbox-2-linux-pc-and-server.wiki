@@ -39,7 +39,7 @@ Sources of error for blank screen:
 Sources of error for logo stuck:
 
 * [u-boot is outdated](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/wiki/%5Bhow%5D-running-newer-u%E2%80%90boot)
-* if booting from USB stick, you might need to add modprobe.blacklist=onboard_usb_hub to the kernel command line
+* if booting from USB stick, you might need to add modprobe.blacklist=onboard_usb_hub to the kernel command line (add it e.g. to "setenv consoleopt" in cfgload)
 
 Installing the distribution
 ---------------------------
