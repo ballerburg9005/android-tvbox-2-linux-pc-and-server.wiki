@@ -1,7 +1,11 @@
+Alternatives to this totorial
+=============================
+It is worth checking out the [Amlogic repository for Armbian](https://github.com/ophub/amlogic-s9xxx-armbian). This will offer you advantages over this method, because you will not run into issues with outdated u-boot files, and they offer dozen of images which are idividually compiled for the specific SoC. However if there are issues or you need a more universal approach, it might be worth following this tutorial.
+
 Using Libreelec scaffolding and kernel
 ======================================
 
-In this tutorial, we will simply use an Libreelec image and switch out the root file system and its location, thanks to a hook in the initramfs of the Libreelec kernel that calls "post-sysroot.sh" on the first partition.
+We will simply use an Libreelec image and switch out the root file system and its location, thanks to a hook in the initramfs of the Libreelec kernel that calls "post-sysroot.sh" on the first partition.
 
 Beware that you need at least kernel 5.2 to use [video acceleration for Mali](https://www.phoronix.com/scan.php?page=news_item&px=Panfrost-DRM-For-Linux-5.2). 
 
