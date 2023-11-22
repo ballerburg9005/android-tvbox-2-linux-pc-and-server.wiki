@@ -1,3 +1,5 @@
+It is assumed that you have an Amlogic box.
+
 Old Android boxes, e.g. 905, might ship with a very outdated u-boot version that can't run newer kernels and simply hangs on kernel load (logo might still show). Thus even if using a working DTB file the boot will still fail. It is recommended (but not ultimately necessary) to use a TTL232 USB serial console adapter for this process, so you can see the console output of your box.
 
 This tutorial will tell you how you can run a newer u-boot version in order to be able to run a recent LibreELEC image.
