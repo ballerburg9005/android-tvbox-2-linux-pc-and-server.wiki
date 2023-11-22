@@ -30,12 +30,16 @@ Lastly, use the "toothpick method" to boot your box into Libreelec. To put simpl
 
 Test if everything works properly (sound, wifi, DVB tuner, etc). 
 
-Sources of error:
+Sources of error for blank screen:
 
 * not pressing the right button or using wrong USB port
 * DTB file doesn't match the box or DTB file is outdated (try other files matching the SoC's type, try LibreELEC 9)
-* u-boot is outdated
+* [u-boot is outdated](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/wiki/%5Bhow%5D-running-newer-u%E2%80%90boot)
 
+Sources of error for logo stuck:
+
+* [u-boot is outdated](https://github.com/ballerburg9005/android-tvbox-2-linux-pc-and-server/wiki/%5Bhow%5D-running-newer-u%E2%80%90boot)
+* if booting from USB stick, you might need to add modprobe.blacklist=onboard_usb_hub to the kernel command line
 
 Installing the distribution
 ---------------------------
@@ -118,3 +122,4 @@ passwd
 apt remove flash-kernel 
 apt-mark hold flash-kernel
 systemctl enable serial-getty@ttyAML0 # use ttyS0 if not Amlogic
+
