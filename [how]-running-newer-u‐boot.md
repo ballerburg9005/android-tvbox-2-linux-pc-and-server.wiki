@@ -2,13 +2,13 @@ Old Android boxes, e.g. 905, might ship with a very outdated u-boot version that
 
 This tutorial will tell you how you can run a newer u-boot version in order to be able to run a recent LibreELEC image.
 
-First, please have a look at [this repository](https://github.com/MatJeheyy/amlogic-s9xxx-openwrt-old/tree/main/amlogic-s9xxx/amlogic-u-boot). It will tell you which u-boot version you need. You can then use the [Armbian images](https://github.com/ophub/amlogic-s9xxx-armbian) to test if running a newer u-boot fixes the issue of not being able to run v5+ kernels.
+First, please have a look at [this repository](https://github.com/MatJeheyy/amlogic-s9xxx-openwrt-old/tree/main/amlogic-s9xxx/amlogic-u-boot). It will tell you which u-boot version you need. You can then use the [Armbian images](https://github.com/ophub/amlogic-s9xxx-armbian) to test if running a newer u-boot fixes the issue of not being able to run v5+ kernels. 
 
 Short summary of the Armbian image test:
 
 * burn [the image](https://github.com/ophub/amlogic-s9xxx-armbian) to USB stick or SDcard
 * edit the uEnv.txt file to point to the correct DTB file
-* copy the u-boot binary from the main partition (not from online link) to u-boot.ext
+* copy the u-boot binary from the main partition (not from online link) to u-boot.ext ([online link to u-boot binaries here](https://github.com/ophub/u-boot/tree/main/u-boot/amlogic/overload))
 
 Unfortunately you then still need to compile u-boot from source, because the Armbian u-boot binaries don't support kernel image compression used by the LibreELEC kernel image.
 
