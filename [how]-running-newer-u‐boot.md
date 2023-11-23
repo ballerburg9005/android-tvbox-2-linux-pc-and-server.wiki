@@ -2,7 +2,7 @@ Note that running a newer u-boot might only be necessary on very old Amlogic box
 
 ### the bad news
 
-If your box is Amlogic, the U-boot files seem to be closed-source. So you can't compile a newer u-boot and have to rely on binary blobs. However even if those blobs were compiled pretty recently, chances are that they don't support the LibreELEC kernel compression type. Ultimately though, you can only test whether or not this is true with trial and error, for which a USB TTL serial console is recommended. So if you want to run LibreELEC and not Armbian, the only way to fix this is to compile LibreELEC yourself (feasible, but takes a long time). I tried to write a tool to uncompress the kernel, but its not that easy.
+If your box is Amlogic, the U-boot files seem to be closed-source. So you can't compile a newer u-boot and have to rely on binary blobs. However even if those blobs were compiled pretty recently, chances are that they don't support the LibreELEC kernel compression type. Ultimately though, you can only test whether or not this is true with trial and error, for which a USB TTL serial console is recommended. So if you want to run a LibreELEC kernel and not Armbian, the only way to fix this is to compile LibreELEC yourself (feasible, but takes a long time). I tried to write a tool to uncompress the kernel, but its not that easy.
 
 ### the good news
 
