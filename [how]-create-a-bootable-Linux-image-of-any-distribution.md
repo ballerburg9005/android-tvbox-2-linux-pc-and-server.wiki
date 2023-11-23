@@ -10,7 +10,7 @@ Short summary of installing Armbian instead:
 
 If your box is not listed, check out the [device tree files](https://github.com/LibreELEC/device-trees-amlogic/tree/master).
 
-However if Armbian doesn't work for you, you might want to follow this tutorial.
+However if Armbian doesn't work for you, you might want to follow this tutorial. You can also use much of the methodology described to swap the Armbian distribution with a different one. 
 
 
 Using Libreelec scaffolding and kernel
