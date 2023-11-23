@@ -8,7 +8,7 @@ Short summary of installing Armbian instead:
 * edit the uEnv.txt file to point to the correct DTB file
 * copy the u-boot binary from the main partition to u-boot.ext u-boot.sd and u-boot.usb ([online link to recent u-boot binaries here](https://github.com/ophub/u-boot/tree/main/u-boot/amlogic/overload))
 
-If your box is not listed, check out the [device tree files](https://github.com/LibreELEC/device-trees-amlogic/tree/master).
+If your box is not listed, check out the [device tree files](https://github.com/LibreELEC/device-trees-amlogic/tree/master) to get an idea of which u-boot to pick.
 
 However if Armbian doesn't work for you, you might want to follow this tutorial. You can also use much of the methodology described to swap the Armbian distribution with a different one. 
 
