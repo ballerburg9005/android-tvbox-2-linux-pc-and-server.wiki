@@ -14,4 +14,6 @@ Short summary:
 * edit the uEnv.txt file to point to the correct DTB file
 * copy the u-boot binary from the main partition to u-boot.ext u-boot.sd and u-boot.usb ([online link to recent u-boot binaries here](https://github.com/ophub/u-boot/tree/main/u-boot/amlogic/overload))
 
+If your box is not listed, check out the [device tree files](https://github.com/LibreELEC/device-trees-amlogic/tree/master).
+
 If you are confused by the aml_autoscripts: basically it just loads u-boot.ext and then the new u-boot parses boot.scr instead. 
