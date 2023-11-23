@@ -1,6 +1,6 @@
 Alternatives to this tutorial
 =============================
-It is worth checking out the [Amlogic repository for Armbian](https://github.com/ophub/amlogic-s9xxx-armbian). This is a new repo for Armbian that was not available as the time of writing, and will offer you advantages over this method (such as newer u-boot). 
+It is worth checking out the [Amlogic repository for Armbian](https://github.com/ophub/amlogic-s9xxx-armbian). This is a new repo for Armbian that was not available at the time of writing, and will offer you advantages over this method (such as newer u-boot). 
 
 Short summary of installing Armbian instead:
 
