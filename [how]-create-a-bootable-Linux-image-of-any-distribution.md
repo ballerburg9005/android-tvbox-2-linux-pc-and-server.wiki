@@ -1,6 +1,17 @@
 Alternatives to this tutorial
 =============================
-It is worth checking out the [Amlogic repository for Armbian](https://github.com/ophub/amlogic-s9xxx-armbian). This is a new repo for Armbian that was not available as the time of writing, and will offer you advantages over this method (such as newer u-boot). However if it doesn't work for you, follow this tutorial.
+It is worth checking out the [Amlogic repository for Armbian](https://github.com/ophub/amlogic-s9xxx-armbian). This is a new repo for Armbian that was not available as the time of writing, and will offer you advantages over this method (such as newer u-boot). 
+
+Short summary of installing Armbian instead:
+
+* burn [the image](https://github.com/ophub/amlogic-s9xxx-armbian) to USB stick or SDcard
+* edit the uEnv.txt file to point to the correct DTB file
+* copy the u-boot binary from the main partition to u-boot.ext u-boot.sd and u-boot.usb ([online link to recent u-boot binaries here](https://github.com/ophub/u-boot/tree/main/u-boot/amlogic/overload))
+
+If your box is not listed, check out the [device tree files](https://github.com/LibreELEC/device-trees-amlogic/tree/master).
+
+However if Armbian doesn't work for you, you might want to follow this tutorial.
+
 
 Using Libreelec scaffolding and kernel
 ======================================
